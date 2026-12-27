@@ -1,0 +1,276 @@
+
+=== AI Model Experiment Tracker ===
+Models stored: 0
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: CSV file path (for example data/models_1000.csv): Loaded 1000 models.
+
+=== AI Model Experiment Tracker ===
+Models stored: 1000
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: Models: 1000 (classification 489, regression 511)
+Average score: 76.92
+Best model: Tree_000621      classification dataset=Reviews      size=99122   epochs=97   score=94.38
+
+=== AI Model Experiment Tracker ===
+Models stored: 1000
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: Model name to find: BERT_000010      classification dataset=Houses       size=90813   epochs=65   score=91.90
+
+=== AI Model Experiment Tracker ===
+Models stored: 1000
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: Model name to find: No model named 'GhostNet'.
+
+=== AI Model Experiment Tracker ===
+Models stored: 1000
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: How many top models (k)? Top 5 models (own heap):
+1. Tree_000621      classification dataset=Reviews      size=99122   epochs=97   score=94.38
+2. ResNet_000079    classification dataset=Reviews      size=99343   epochs=95   score=94.31
+3. BERT_000674      classification dataset=Cats         size=99257   epochs=91   score=94.12
+4. SVM_000471       classification dataset=Houses       size=90994   epochs=98   score=94.06
+5. BERT_000581      classification dataset=Cats         size=96965   epochs=91   score=94.01
+Own heap: 1.822 ms | Merge sort: 1.266 ms | same result: yes
+
+=== AI Model Experiment Tracker ===
+Models stored: 1000
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: From name (for example Lasso): To name   (for example SVM): KNN_000012       regression     dataset=Cats         size=2907    epochs=36   score=45.59
+KNN_000028       regression     dataset=Reviews      size=42946   epochs=5    score=50.43
+KNN_000030       regression     dataset=Houses       size=30706   epochs=80   score=81.93
+KNN_000054       regression     dataset=Faces        size=82994   epochs=6    score=59.61
+KNN_000055       regression     dataset=Prices       size=97283   epochs=24   score=81.31
+KNN_000056       regression     dataset=Prices       size=71611   epochs=44   score=84.79
+KNN_000057       regression     dataset=Prices       size=3516    epochs=94   score=54.66
+KNN_000074       regression     dataset=Reviews      size=14607   epochs=38   score=61.06
+KNN_000076       regression     dataset=Houses       size=77234   epochs=67   score=89.44
+KNN_000083       regression     dataset=Cats         size=41348   epochs=94   score=86.93
+KNN_000085       regression     dataset=Houses       size=20871   epochs=87   score=78.05
+KNN_000090       regression     dataset=Reviews      size=36107   epochs=33   score=72.08
+KNN_000092       regression     dataset=Cats         size=72865   epochs=27   score=79.12
+KNN_000093       regression     dataset=Reviews      size=60995   epochs=42   score=82.44
+KNN_000097       regression     dataset=Prices       size=1092    epochs=46   score=42.82
+KNN_000099       regression     dataset=Prices       size=25155   epochs=77   score=78.91
+KNN_000100       regression     dataset=Reviews      size=47192   epochs=61   score=83.79
+KNN_000104       regression     dataset=Cats         size=81308   epochs=95   score=92.24
+KNN_000105       regression     dataset=Prices       size=33713   epochs=51   score=77.30
+KNN_000111       regression     dataset=Reviews      size=3491    epochs=86   score=53.62
+KNN_000116       regression     dataset=Sensors      size=53659   epochs=60   score=85.02
+KNN_000121       regression     dataset=Reviews      size=28565   epochs=49   score=74.41
+KNN_000126       regression     dataset=Faces        size=22991   epochs=24   score=60.98
+KNN_000131       regression     dataset=Faces        size=24825   epochs=52   score=73.25
+KNN_000136       regression     dataset=Houses       size=34209   epochs=95   score=85.12
+KNN_000142       regression     dataset=Prices       size=43688   epochs=58   score=82.30
+KNN_000144       regression     dataset=Prices       size=16144   epochs=50   score=66.35
+KNN_000145       regression     dataset=Cats         size=96963   epochs=55   score=89.68
+KNN_000152       regression     dataset=Prices       size=61535   epochs=79   score=88.93
+KNN_000162       regression     dataset=Houses       size=51333   epochs=60   score=84.54
+KNN_000167       regression     dataset=Prices       size=85470   epochs=10   score=67.19
+KNN_000171       regression     dataset=Houses       size=29489   epochs=100  score=84.06
+KNN_000172       regression     dataset=Houses       size=26292   epochs=41   score=70.61
+KNN_000184       regression     dataset=Cats         size=7890    epochs=89   score=64.34
+KNN_000198       regression     dataset=Prices       size=91318   epochs=67   score=90.71
+KNN_000200       regression     dataset=Faces        size=85830   epochs=47   score=87.28
+KNN_000201       regression     dataset=Houses       size=63129   epochs=7    score=58.08
+KNN_000204       regression     dataset=Reviews      size=88326   epochs=56   score=89.08
+KNN_000213       regression     dataset=Reviews      size=4508    epochs=61   score=52.73
+KNN_000216       regression     dataset=Houses       size=59116   epochs=45   score=82.88
+KNN_000231       regression     dataset=Houses       size=31641   epochs=46   score=74.97
+KNN_000234       regression     dataset=Faces        size=88619   epochs=9    score=66.18
+KNN_000250       regression     dataset=Reviews      size=42692   epochs=9    score=56.38
+KNN_000252       regression     dataset=Reviews      size=19636   epochs=74   score=74.95
+KNN_000255       regression     dataset=Cats         size=69956   epochs=5    score=55.29
+KNN_000259       regression     dataset=Cats         size=57656   epochs=57   score=85.24
+KNN_000268       regression     dataset=Prices       size=4642    epochs=21   score=45.24
+KNN_000276       regression     dataset=Prices       size=38589   epochs=33   score=73.05
+KNN_000277       regression     dataset=Reviews      size=32330   epochs=55   score=77.76
+KNN_000278       regression     dataset=Houses       size=83442   epochs=59   score=89.04
+... 87 more not shown.
+
+=== AI Model Experiment Tracker ===
+Models stored: 1000
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: Model name to delete: Deleted 'BERT_000010'.
+
+=== AI Model Experiment Tracker ===
+Models stored: 999
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: Model name to find: No model named 'BERT_000010'.
+
+=== AI Model Experiment Tracker ===
+Models stored: 999
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: Type: 1 = classification, 2 = regression
+Model type: Model name (unique): Dataset name: Dataset size (samples): Epochs: Added: MyNet            classification dataset=Cats         size=50000   epochs=20   score=74.50
+
+=== AI Model Experiment Tracker ===
+Models stored: 1000
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: Type: 1 = classification, 2 = regression
+Model type: Model name (unique): Dataset name: Dataset size (samples): Epochs: Not added: A model named 'MyNet' already exists.
+
+=== AI Model Experiment Tracker ===
+Models stored: 1000
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: Type: 1 = classification, 2 = regression
+Model type: Invalid type. Nothing added.
+
+=== AI Model Experiment Tracker ===
+Models stored: 1000
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: Please enter a whole number.
+Choose an option: How many top models (k)? k must be at least 1.
+
+=== AI Model Experiment Tracker ===
+Models stored: 1000
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: How many top models (k)? Top 3 models (own heap):
+1. Tree_000621      classification dataset=Reviews      size=99122   epochs=97   score=94.38
+2. ResNet_000079    classification dataset=Reviews      size=99343   epochs=95   score=94.31
+3. BERT_000674      classification dataset=Cats         size=99257   epochs=91   score=94.12
+Own heap: 0.064 ms | Merge sort: 0.206 ms | same result: yes
+
+=== AI Model Experiment Tracker ===
+Models stored: 1000
+ 1. Add a model
+ 2. Find a model by name            (hash table)
+ 3. List models alphabetically      (red-black tree)
+ 4. Models in a name range          (red-black tree)
+ 5. Top-k best models               (own heap vs sorting)
+ 6. Rank ALL models by score        (merge sort)
+ 7. Delete a model
+ 8. Load models from a CSV file
+ 9. Generate sample models
+10. Statistics
+ 0. Exit
+Choose an option: Goodbye!

@@ -1,0 +1,35 @@
+GITHUB COMMITS - a suggested order (do it for real, step by step, never fake dates)
+=====================================================================================
+The brief asks for regular commits. Create the repository on github.com first (name: ai-model-tracker,
+tick "Add a README"? NO - leave it empty), then in the project folder:
+
+  git init
+  git branch -M main
+  git remote add origin https://github.com/YOUR-USERNAME/ai-model-tracker.git
+
+Then commit in small steps. For each step: run the "git add" line, then the "git commit" line.
+
+1) git add .gitignore lib scripts
+   git commit -m "Set up project structure, algs4 library and run scripts"
+2) git add src/tracker/model
+   git commit -m "Add AIModel hierarchy: abstract AIModel, classification and regression models, factory"
+3) git add src/tracker/ds
+   git commit -m "Implement own binary-heap priority queue MyMinPQ (swim, sink, insert, delMin)"
+4) git add src/tracker/service
+   git commit -m "Add ModelRegistry (hash table + red-black tree) and RankingService (top-k two ways)"
+5) git add src/tracker/io data
+   git commit -m "Add CSV loader, data generator and datasets"
+6) git add src/tracker/app
+   git commit -m "Add menu-driven application with input validation"
+7) git add test results/test_output.txt
+   git commit -m "Add 15 tests including edge cases and different dataset sizes"
+8) git add src/tracker/bench results
+   git commit -m "Add benchmark: sorting vs heap, k sweep, lookup comparison, with results"
+9) git add docs
+   git commit -m "Add UML diagram, technical report and topic proposal"
+10) git add README.md
+    git commit -m "Add README with build, run and test instructions"
+11) git push -u origin main
+
+Tip: after any later change, commit again with a short message. Put the final repository link in README.md,
+in the report (title page) and in the submission.

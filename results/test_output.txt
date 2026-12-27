@@ -1,0 +1,22 @@
+=== AI Model Experiment Tracker: tests ===
+PASS  T01 add and find a model (normal case)
+PASS  T02 duplicate name is rejected (duplicate key)
+PASS  T03 unknown name returns null, delete of unknown name returns false
+PASS  T04 delete keeps both symbol tables consistent
+PASS  T05 empty registry: top-k, order, first/last name (empty input)
+PASS  T06 invalid model data is refused (validation)
+PASS  T07 own heap: heap order holds and delMin returns sorted order
+PASS  T08 own heap: empty heap throws, null insert refused
+PASS  T09 top-k: heap result equals sorting result (sizes 10, 100, 1000, 10000)
+PASS  T10 top-k with k <= 0 is refused (invalid input)
+PASS  T11 alphabetical order and name range (red-black tree)
+PASS  T12 polymorphism: each subclass scores differently, more training = higher score
+PASS  T13 CSV loader: valid lines loaded, bad and duplicate lines skipped
+PASS  T14 missing CSV file gives an IOException (not a crash)
+      n=100     build registry      4.50 ms | top-10      0.09 ms
+      n=1000    build registry      0.61 ms | top-10      0.69 ms
+      n=10000   build registry     15.96 ms | top-10     15.27 ms
+      n=100000  build registry    188.46 ms | top-10     86.53 ms
+PASS  T15 different dataset sizes: build, top-10 and lookup work (with timings)
+
+Result: 15 passed, 0 failed

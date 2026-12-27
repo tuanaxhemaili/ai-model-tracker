@@ -1,0 +1,33 @@
+TOPIC PROPOSAL - Data Structures Individual Term Project 2026/2027
+Student: Tuana Xhemaili - 1009110
+
+1. Working title and problem
+   AI Model Experiment Tracker. An AI team trains hundreds or thousands of models. They need a program that stores
+   the experiments, finds a model by name, lists them alphabetically or in a name range, and shows the top-k best
+   models quickly. (Same domain as my OOP project, rebuilt around data structures.)
+
+2. Functional requirements
+   1. Add a model (type, name, dataset, size, epochs) with input validation; duplicate names are refused.
+   2. Find a model by exact name.
+   3. List all models alphabetically.
+   4. List the models whose names lie in a given range.
+   5. Show the top-k best models by score.
+   6. Rank all models by score.
+   7. Delete a model.
+   8. Load models from a CSV file (bad lines are reported, not fatal).
+   9. Generate sample models for testing.
+   10. Show statistics.
+
+3. algs4 data structures and their role
+   LinearProbingHashST: lookup by name. RedBlackBST: sorted names, ranges, first/last. Merge: sorting for the
+   comparison and for the full ranking.
+
+4. Core algorithm implemented independently
+   A binary-heap min priority queue (MyMinPQ) with insert, delMin, swim and sink.
+
+5. Algorithm comparison
+   Top-k models: sort everything with merge sort (O(N log N)) versus a bounded min-heap of size k (O(N log k)).
+   Extra: lookup by name with a linear scan, a red-black tree and a hash table.
+
+6. Dataset
+   Generated CSV files with 100, 1,000 and 10,000 models (and up to 100,000 models in memory for timings).

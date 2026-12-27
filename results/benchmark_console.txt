@@ -1,0 +1,21 @@
+TEST 1: top-10 models. Merge sort (A) vs own heap (B)
+         N      sort (ms)      heap (ms)  sort/heap
+      1000          0.318          0.219       1.5x
+     10000          6.762          0.945       7.2x
+    100000         35.349          4.330       8.2x
+
+TEST 2: N = 100000, k grows. Merge sort (A) vs own heap (B)
+         k      sort (ms)      heap (ms)  sort/heap
+        10         35.050          4.625       7.6x
+      1000         34.496         14.802       2.3x
+     10000         33.975         25.894       1.3x
+     50000         34.029         45.468       0.7x
+    100000         36.049         55.675       0.6x
+
+TEST 3 (extra): 1000 lookups by name. Linear scan (A), red-black tree (B), hash table (C)
+         N      scan (ms)   RB tree (ms)      hash (ms)
+      1000          1.392          0.179          0.138
+     10000         56.027          0.305          0.060
+    100000        452.480          0.568          0.068
+
+Saved results/benchmark_results.csv (check value true)
